@@ -1,9 +1,9 @@
 # PV-workflow
 ## This is my first repository 
 <br>
-* Author *- Anjali Kumari
+# Author #- Anjali Kumari
 <br>
-** Disclaimer **: All cases,narrative and coding are simulated educational exercise and not medical or regulatory advice.
+## Disclaimer ##: All cases,narrative and coding are simulated educational exercise and not medical or regulatory advice.
 <br>
 ** Patient and History **: A 35 year old female [ R.K] with mild seasonal allergies and no other known conditions.
 <br> 
